@@ -1,0 +1,29 @@
+# Only zip archives are committed
+/.Net Practice/
+/Angular/
+/ASPNet WebAPi/
+/Authentication/
+/Azure CICD/
+/BasiDotNet/
+/C Sharp/
+/Database/
+/DesignPattern/
+/Docker/
+/GarbageCollection/
+/GraphQL/
+/JavaScript & TypeScript/
+/JWT/
+/Kafka/
+/Kong/
+/LinkedInJobApply/
+/Low Level Design/
+/OOP/
+/Performance/
+/React/
+/Saga/
+/Sharding and Kong/
+/Solid/
+/System Design/
+/TDD/
+/TestPreparation/
+/Threading/
